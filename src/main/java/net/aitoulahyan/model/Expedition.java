@@ -29,7 +29,6 @@ public class Expedition {
         return true;
     }
 
-    /** Somme des coûts de tous les tronçons, options comprises. */
     public double estimerCout() {
         if (!estItineraireValide())
             throw new IllegalStateException("Itinéraire invalide : estimation indisponible");
@@ -46,7 +45,6 @@ public class Expedition {
         for (ExpeditionObserver o : observers) o.onEtatChange(this, ancien, nouveau);
     }
 
-    // ---- accès réservé aux états (même package) ----
     void changerEtat(EtatExpedition nouvel) {
         String ancien = etat.nom();
         etat = nouvel;

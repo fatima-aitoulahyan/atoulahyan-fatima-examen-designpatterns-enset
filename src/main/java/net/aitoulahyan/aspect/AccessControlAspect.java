@@ -1,5 +1,6 @@
 package net.aitoulahyan.aspect;
 
+import net.aitoulahyan.security.SecurityContext;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
@@ -18,7 +19,6 @@ public class AccessControlAspect {
     @Around("operationsSensibles()")
     public Object controler(ProceedingJoinPoint pjp) throws Throwable {
         if (!SecurityContext.aRole(Role.AGENT)) {
-            // refus AVANT proceed() : aucun changement d'état possible
             throw new AccessDeniedException("Accès refusé à '" + pjp.getSignature().getName()
                     + "' : rôle AGENT requis");
         }
