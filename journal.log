@@ -1,0 +1,460 @@
+déc. 07, 2026 5:09:26 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.abonner -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.abonner -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterDirect -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterDirect -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.ajouterOption -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.ajouterOption -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: SuiviRenforce.supplement -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ManutentionSpeciale.supplement -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.setPolitique -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifExpress.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: SuiviRenforce.supplement -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ManutentionSpeciale.supplement -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.setPolitique -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifExpress.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: SuiviRenforce.supplement -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: AncienCalculateur.prixCentimes -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: AncienCalculateurAdapter.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ManutentionSpeciale.supplement -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getColis -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getReference -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TableauDeBord.onEtatChange -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getColis -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getReference -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ServiceInfoClient.onEtatChange -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.notifier -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.changerEtat -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.expedier -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.expedier -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getNomEtat -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EtatExpedition.expedier -> EXCEPTION OperationInterditeException : Opération 'expedier' interdite dans l'état 'En transit'
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.expedier -> EXCEPTION OperationInterditeException : Opération 'expedier' interdite dans l'état 'En transit'
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EtatExpedition.ajouterTroncon -> EXCEPTION OperationInterditeException : Opération 'ajouterTroncon' interdite dans l'état 'En transit'
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterTroncon -> EXCEPTION OperationInterditeException : Opération 'ajouterTroncon' interdite dans l'état 'En transit'
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.desabonner -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Livree.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getColis -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getReference -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TableauDeBord.onEtatChange -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.notifier -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.changerEtat -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.confirmerLivraison -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.confirmerLivraison -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Livree.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getNomEtat -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Livree.nom -> SUCCES
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EtatExpedition.expedier -> EXCEPTION OperationInterditeException : Opération 'expedier' interdite dans l'état 'Livrée'
+déc. 07, 2026 5:09:27 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.expedier -> EXCEPTION OperationInterditeException : Opération 'expedier' interdite dans l'état 'Livrée'
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.abonner -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.abonner -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterDirect -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterDirect -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterTroncon -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.ajouterOption -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.ajouterOption -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: SuiviRenforce.supplement -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ManutentionSpeciale.supplement -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.setPolitique -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifExpress.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: SuiviRenforce.supplement -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifStandard.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ManutentionSpeciale.supplement -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.setPolitique -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TarifExpress.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: SuiviRenforce.supplement -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getPoidsKg -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getPolitiqueEffective -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: AncienCalculateur.prixCentimes -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: AncienCalculateurAdapter.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ManutentionSpeciale.supplement -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: OptionTarif.calculer -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.cout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estimerCout -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.expedier -> EXCEPTION AccessDeniedException : Accès refusé à 'expedier' : rôle AGENT requis
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getNomEtat -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getArrivee -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Troncon.getDepart -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Site.equals -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.estItineraireValide -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getColis -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getReference -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TableauDeBord.onEtatChange -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getColis -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getReference -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: ServiceInfoClient.onEtatChange -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.notifier -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.changerEtat -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Preparation.expedier -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.expedier -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EtatExpedition.ajouterTroncon -> EXCEPTION OperationInterditeException : Opération 'ajouterTroncon' interdite dans l'état 'En transit'
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.ajouterTroncon -> EXCEPTION OperationInterditeException : Opération 'ajouterTroncon' interdite dans l'état 'En transit'
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.desabonner -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Livree.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getColis -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Colis.getReference -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: TableauDeBord.onEtatChange -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.notifier -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.changerEtat -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EnTransit.confirmerLivraison -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.confirmerLivraison -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Livree.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.getNomEtat -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Livree.nom -> SUCCES
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: EtatExpedition.expedier -> EXCEPTION OperationInterditeException : Opération 'expedier' interdite dans l'état 'Livrée'
+déc. 07, 2026 5:10:29 PM net.aitoulahyan.aspect.JournalisationAspect enregistrer
+INFOS: Expedition.expedier -> EXCEPTION OperationInterditeException : Opération 'expedier' interdite dans l'état 'Livrée'

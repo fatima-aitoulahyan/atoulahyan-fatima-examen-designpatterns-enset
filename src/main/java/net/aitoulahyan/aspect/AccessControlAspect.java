@@ -1,19 +1,18 @@
 package net.aitoulahyan.aspect;
 
+import net.aitoulahyan.security.AccessDeniedException;
+import net.aitoulahyan.security.Role;
 import net.aitoulahyan.security.SecurityContext;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
 import org.aspectj.lang.annotation.Pointcut;
 
-import net.aitoulahyan.security.Role;
-import java.nio.file.AccessDeniedException;
-
 @Aspect
 public class AccessControlAspect {
 
-    @Pointcut("execution(public void com.enset.expedition.model.Expedition.expedier())"
-            + " || execution(public void com.enset.expedition.model.Expedition.confirmerLivraison())")
+    @Pointcut("execution(public void net.aitoulahyan.model.Expedition.expedier())"
+            + " || execution(public void net.aitoulahyan.model.Expedition.confirmerLivraison())")
     public void operationsSensibles() {}
 
     @Around("operationsSensibles()")

@@ -1,6 +1,5 @@
 package net.aitoulahyan.aspect;
 
-
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
@@ -14,7 +13,7 @@ import java.util.logging.Logger;
 import java.util.logging.SimpleFormatter;
 
 @Aspect
-@DeclarePrecedence("com.enset.expedition.aspect.JournalisationAspect, com.enset.expedition.aspect.AccessControlAspect")
+@DeclarePrecedence("net.aitoulahyan.aspect.JournalisationAspect, net.aitoulahyan.aspect.AccessControlAspect")
 public class JournalisationAspect {
 
     private static final Logger LOG = Logger.getLogger("journal");
@@ -28,8 +27,8 @@ public class JournalisationAspect {
         } catch (Exception ignored) { /* journal fichier optionnel */ }
     }
 
-    @Pointcut("(execution(* com.enset.expedition.model..*.*(..)) || execution(* com.enset.expedition.tarif..*.*(..)))"
-            + " && !within(com.enset.expedition.aspect..*)")
+    @Pointcut("(execution(* net.aitoulahyan.model..*.*(..)) || execution(* net.aitoulahyan.tarif..*.*(..)))"
+            + " && !within(net.aitoulahyan.aspect..*)")
     public void methodesDuModele() {}
 
     @Around("methodesDuModele()")
