@@ -6,7 +6,7 @@ import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
 import org.aspectj.lang.annotation.Pointcut;
 
-import javax.management.relation.Role;
+import net.aitoulahyan.security.Role;
 import java.nio.file.AccessDeniedException;
 
 @Aspect

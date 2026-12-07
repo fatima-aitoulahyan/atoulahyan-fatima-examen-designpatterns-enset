@@ -1,6 +1,8 @@
 package net.aitoulahyan.model;
 
 
+import net.aitoulahyan.tarif.PolitiqueTarifaire;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;

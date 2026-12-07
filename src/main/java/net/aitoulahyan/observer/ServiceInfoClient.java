@@ -1,5 +1,8 @@
 package net.aitoulahyan.observer;
 
+import net.aitoulahyan.model.Expedition;
+import net.aitoulahyan.model.ExpeditionObserver;
+
 import java.util.function.Consumer;
 
 public class ServiceInfoClient implements ExpeditionObserver {
